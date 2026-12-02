@@ -1,4 +1,5 @@
-﻿# Cálculo Numérico
+
+# Cálculo Numérico
 
 ## 1. Como as aproximações afetam a pressão e a vazão?
 
